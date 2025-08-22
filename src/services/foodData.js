@@ -1,0 +1,68 @@
+const foodData = [
+  {
+    id: 1,
+    name: 'ก๋วยเตี๋ยวเรือ',
+    description: 'ก๋วยเตี๋ยวเรือรสเด็ดเข้มข้น จัดจ้านถึงใจ ราคาเบาๆ อิ่มอร่อยแบบไม่ต้องปรุงเพิ่ม!',
+    price: '40',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRo5eHbCflRDAJRcOAYoQHLwW3K27GH2kH4A&s',
+    tags: ['อาหารคาว', 'ก๋วยเตี๋ยว', 'เผ็ด'],
+  },
+  {
+    id: 2,
+    name: 'เครปเย็น',
+    description: 'เครปเย็นไส้แน่น ครีมสดหอมหวาน พร้อมผลไม้สดตามฤดูกาล',
+    price: '35',
+    imageUrl: 'https://static.thairath.co.th/media/dFQROr7oWzulq5Fa5K35eyRgbInwRWVLKE9nibXs9hEZYlwnB0szT4URptRnV4b1INZ.webp',
+    tags: ['ของหวาน', 'เครป', 'ของกินเล่น'],
+  },
+  {
+    id: 3,
+    name: 'ไก่ย่างห้าดาว',
+    description: 'ไก่ย่างหอมๆ เนื้อนุ่ม หนังกรอบ หมักเครื่องเทศรสจัดจ้าน',
+    price: '120',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZXkH1Qwex6MlKprL3Ondzfz_iteJMvSwNw&s',
+    tags: ['อาหารคาว', 'อาหารอีสาน', 'ไก่ย่าง'],
+  },
+  {
+    id: 4,
+    name: 'น้ำส้มคั้น',
+    description: 'น้ำส้มคั้นสดๆ จากส้มแท้ 100% หวานอมเปรี้ยว ชื่นใจ ดับกระหายคลายร้อน',
+    price: '25',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnHYW7iEUdsvEK6gnCHp-JEfZREaVwy0ub0Q&s',
+    tags: ['เครื่องดื่ม', 'น้ำผลไม้'],
+  },
+  {
+    id: 5,
+    name: 'ปลาหมึกย่าง',
+    description: 'ปลาหมึกสดๆ ย่างเตาถ่านหอมๆ เนื้อเด้งกำลังดี ทานคู่กับน้ำจิ้มซีฟู้ดรสแซ่บ',
+    price: '80',
+    imageUrl: 'https://www.foodequipment.co.th/wp-content/uploads/2024/10/7-14.jpg',
+    tags: ['อาหารทะเล', 'ของกินเล่น', 'ย่าง'],
+  },
+  {
+    id: 6,
+    name: 'ข้าวเหนียวมะม่วง',
+    description: 'ข้าวเหนียวมูนกะทิหอมหวาน เสิร์ฟพร้อมมะม่วงสุกฉ่ำ',
+    price: '50',
+    imageUrl: 'https://www.ofm.co.th/blog/wp-content/uploads/2025/02/%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B8%A7%E0%B8%A1%E0%B8%B0%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87.png',
+    tags: ['ของหวาน', 'ผลไม้', 'ยอดนิยม'],
+  },
+  {
+    id: 7,
+    name: 'ส้มตำ',
+    description: 'ส้มตำรสจัดจ้าน เปรี้ยว หวาน เผ็ด ลงตัว',
+    price: '45',
+    imageUrl: 'https://www.unileverfoodsolutions.co.th/th/chef-inspiration/simple-tips-for-great-flavour/somtum-green-papaya-salad-recipes/jcr:content/parsys/content-aside-footer/tipsandadvice_953595_984236123/image.img.jpg/1695118740332.jpg',
+    tags: ['อาหารอีสาน', 'เผ็ด', 'ส้มตำ'],
+  },
+  {
+    id: 8,
+    name: 'ผัดไทย',
+    description: 'ผัดไทยรสกลมกล่อม เส้นจันท์เหนียวนุ่ม ผัดกับกุ้งสดตัวโต',
+    price: '60',
+    imageUrl: 'https://img.kapook.com/u/2015/surauch/cook2/PT2.jpg',
+    tags: ['อาหารคาว', 'ผัดไทย', 'เส้น'],
+  },
+];
+
+export default foodData;
